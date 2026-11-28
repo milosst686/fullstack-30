@@ -1,0 +1,20 @@
+Day1-----------------------------------------------------------------
+First name of JavaScript was Live script, than microsof team revers engeneer it as JScript, than it was standardized by europians with name ECMAScript;
+Interpreted languages: JavaScript, Phyton, Ruby vs Complied languages: Java, c/c++,Swift;
+I can not type int a and declare it like int, but i can say var a and declare it;
+2.44 is number, ther are no decimals;
+Slecet all in console tahn ctrl+/, it will make all selected comment;
+Functions like toUpperCase and toLowerCase for text manipulation;
+    Example I created for the test:
+        name;
+        name = prompt("What is your name?");
+        var firstLetter = name.slice(0,1).toUpperCase();
+        var restOfName = name.slice(1,name.length).toLowerCase();
+        alert("Welcome to the lesson "+firstLetter+restOfName+". Hope you will enjoy it!");
+    This will always set first letter of name to Upper case and keep rest of the name to lower;
+Modulo 5%2 = 1, since 1 will be leftover when 5 is devided by 2;
+Increments and decrements are same as in C# i know;
+Functions are same as the one I am creating while making games in C#;
+In https://stanford.edu/~cpiech/karel/ide.html (karel bot)- we created code ot place bipers in diagonal, and in checker patern;
+Using floor function to make whole number;
+Using Math.round to make full number ? why not floor ?
