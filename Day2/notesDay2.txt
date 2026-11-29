@@ -1,0 +1,20 @@
+ Math.random(n)- it is range from 0-1, and if we need bigger range, we just multiply this with range we need Math.random(n)*x than u use floor to round it math.floor(n*x)+1;
+ If statements are same as I'm used to it, but heard that conditional (ternary) operator are used more often (condition ? expressionIfTrue : expressionIfFalse);
+ Difrerence between == and ===, this is clear, new === is that left side must be identical to right side, while 5 == "5" is true, 5 === "5" is not true since left side is number and right side is string;
+ Where we can se use of != and !== since i never saw !==, i understand it  but i dont see the use of it ?;
+ Comparators are same as in C# for game dev so familiar with that;
+ Array list works same as I know it. New part is function as includes or at least i newve seen it before;
+ All loops are same basics as per developement I know from game developement;
+ Insted of while loop i used for loop, which one is better to use and when ? And also what is more optimized way?;
+ We learned yesterday that best option is to use const and let, but in course they use var all the time, is this only for start and later will chage and start
+ using most optimized ways or is it something that was changed in receant and video is too old ?;
+
+ Following code is not working since count for Array is 0, and I should use length instead
+ for(let i=0;i<expenses.count; i++)  ---> use length instead
+    {
+        ammount = expenses[i].amount;
+        totalExpenses = totalExpenses + ammount ;
+    }
+    console.log(`Your total expenses are ${totalExpenses}`);
+
+    Revise expenses, and practice more, since this is new for me and I need to learn it better.

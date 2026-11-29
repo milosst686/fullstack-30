@@ -1,4 +1,3 @@
-Day1-----------------------------------------------------------------
 First name of JavaScript was Live script, than microsof team revers engeneer it as JScript, than it was standardized by europians with name ECMAScript;
 Interpreted languages: JavaScript, Phyton, Ruby vs Complied languages: Java, c/c++,Swift;
 I can not type int a and declare it like int, but i can say var a and declare it;
