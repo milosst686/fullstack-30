@@ -1,0 +1,14 @@
+I understand little bit more about objects in JS but still need to work on counts[fruit] = (counts[fruit] || 0) + 1;
+New subject i stumbled uppon, for...in  and for...of;
+hero["hp"] - quotes inside brackets are the same as hero.hp - from object-lab;
+hero[key]- key holds "hp", so this opens the hp box (now 80) - from object-lab;
+for...of = each item (arrays, strings). for...in = each key (objects). Don't use for...in on arrays;
+
+Both new way and old way in mapFilterReduce script are news for me, did masterclas skiped something?;
+So the Find, findIndex, map, filter and reduce are usefull methods to optimize code.;
+Than chellenge is provided in video 417 that requires using the map function with new substring metod never mentioned before.
+This is all advance and still fell like I missed big chunk of knowelkedge between basics to these functions, like moving from 0 to 4 on scale from 1-10;
+The arrow function in next video is comon so knew that already;
+Couldnt do last challenge since i did not follow all the videos and do not have app like they do;
+
+Use console.table to represent array in table foramt;
