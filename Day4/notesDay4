@@ -1,0 +1,14 @@
+Destructuring is news for me, it is clear for now, and it is diferent than im used to in Unity i could just call it directly from other script.
+Will need to put more time in it since it is important.;
+using ...Array to add that array to another, you can add it in any place in Array. This also works with objects.;
+What is cosure ? closure is a function that remembers the variables from the place where it was created, even after the outer function has finished;
+?. and ??, this is advance, not for someone that is first week in this;
+
+Getting stuvk in tasks since was setting const tasks in tasks instead  task of tasks;
+Solved many tasks by experimenting and learning, not great methot, but im moving forward;
+
+Must repeat since these are my weak points fo now:
+forEach returns undefined, and map returns the new array.;
+Spread: the later key wins ({ ...base, id: 2 } gives id: 2).;
+?. gives undefined, never null.;
+?? replaces only null or undefined, while || replaces any falsy value.;
