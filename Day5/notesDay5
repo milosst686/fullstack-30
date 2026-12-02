@@ -1,0 +1,8 @@
+falsy are false, 0, "" (empty string), null, undefined, NaN. Everything else is truthy, including "0", [] and {};
+practice  [0, "", "0", null, [], {}, "false", NaN, undefined, -1] where we have false,false,truthy, false,truthy,truthy,truthy,false,false,truthy;
+
+If we want to use inline JavaScript like alert("Hello"), we need to degrade symbols and rit alert('Hello');
+Go again over querySelector and all the basic stuff just as reminder to it since wasnt used in decade;
+Best practice is to put script s right at the end, just before closing of the body tag. This way we make sure everything will work;
+DOM - Document object module;
+innerHTML vs textContent -> Selecting whole propery between tags vs selecting just text part
