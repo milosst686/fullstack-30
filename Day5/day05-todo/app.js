@@ -1,6 +1,7 @@
 const form = document.querySelector("#task-form");
 const input = document.querySelector("#task-input");
 const list = document.querySelector("#task-list");
+const clearBtn = document.querySelector("#clear-done");
 
 let tasks = JSON.parse(localStorage.getItem("tasks")) ?? [];
 
@@ -32,6 +33,12 @@ list.addEventListener("click", (event) =>{
         save();
         render();
 });
+
+clearBtn.addEventListener("click", (event)=>{
+     tasks = tasks.filter(t => !t.done);
+        save();
+        render();
+})
 
 function render() { 
     list.replaceChildren();
