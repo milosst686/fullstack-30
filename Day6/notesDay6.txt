@@ -1,0 +1,2 @@
+set timeout, cleare timeout and than, what the hell is it, and how to use it ?;
+types of funcitons -> asynchron
