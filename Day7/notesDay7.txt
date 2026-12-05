@@ -1,0 +1,7 @@
+Started with creation of Next.js app based on Udemy course Next.js Crash Course: Build a Full-Stack App in a Weekend;
+1. Created next up by using npx create-next-app@latest my-next-app;
+2. run appliocation with npm run dev;
+3. Adding two more pages, About and Contacts;
+4. Created and added first compoonent.;
+5. Just copy pasting everything, nothing is explained, only paste this here, paste that there ... etc, 
+is this course or we can use AI couse it is the same ?;
