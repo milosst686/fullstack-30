@@ -1,0 +1,3 @@
+Today Im doing course about TailwindCss on udemy (TailwindCSS from A to Z: Master TailwindCSS Quickly);
+shortcut li*2 can create 2 li at once, this is interesting and usefull, and shift+alt+A to comment/uncomment all selected;
+Course is done with 1 webpage created, was wery quick and was not hard, just pure info available on web, but was nice to follow with and create project;
