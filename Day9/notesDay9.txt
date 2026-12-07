@@ -1,0 +1,4 @@
+what is Subtitle:nth-of-type(2) for ?;
+It shows me to import Menu from components/Menu even though i dont have Menu.tsx and i have menu.tsx;
+Very bad course only copy pasting, so i will give up on it since theres no popint in it, i learned nothing, just copy pasting.;
+{products.map((product) =>(<ProductCard name={product.name} price={product.price} />))} why is here products in () as well as function ? Shouldnt funciton be in {} ?;

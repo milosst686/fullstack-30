@@ -5,10 +5,10 @@
 .Sidebar {
   display: flex;
   flex-direction: column;
-  width: 160px;
+  width: 260px;
   flex-shrink: 0;
   padding: 16px;
-  background-color: rgb(43, 37, 78);
+  background-color: slateblue;
   height: calc(100vh - 60px);
   overflow: hidden;
 }
@@ -18,19 +18,27 @@
   padding-left: 12px;
 }
 
-.Menu ul {
+.Subtitle:nth-of-type(2) {
+  margin-top: 16px;
+}
+
+.Menu:nth-of-type(2) {
+  height: 100%;
+  overflow-y: auto;
+}
+
+.Menu:nth-of-type(2) ul {
+  flex-direction: column;
+}
+
+.Card {
   display: flex;
+  align-items: center;
   gap: 8px;
-  list-style: none;
 }
 
-.Menu a {
-  display: block;
-  padding: 8px 12px;
-  border-radius: 8px;
-}
-
-.Menu a:hover,
-.Menu a[data-active="true"] {
-  background-color: darkslateblue;
+.Card img {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
 }

@@ -1,7 +1,7 @@
 import styles from "./page.module.css";
 
 export default function Contacts() {
-  return (
+   return (
     <main className={styles.Main}>
       <h2>Welcome to your Contacts</h2>
       <div className={styles.Card}>
