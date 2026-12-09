@@ -1,0 +1,5 @@
+Createing static page based on Scrimba React course.;
+There are multiple ways to import react, we used {createRoot} or fully import ReactDOM but after we use createRoot/ReactDOM.createRoot;
+Using Vite to create react project. What is best way to create React project, is there one  ?
+Libraries vs Frameworks;
+Create element vs document.createElement;
