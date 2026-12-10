@@ -1,0 +1,104 @@
+Creating first custom component in react;
+React is declarative vs imperative coding ?;
+appendChiled used to add object to selected element ?;
+To have multiple elements created in one render, you need to wrap it in parent eolement like in this case 
+<div, main, artical or other element> waht is the best one to choose ?;
+
+Questions i got for review:
+1. Where does React put all of the elements I create in JSX when I 
+   call `root.render()`?
+
+answear: It puts all the elements in our root, probably previosue devined by getingElementByID("root");
+
+2. What would show up in my console if I were to run this line of code:
+```
+console.log(<h1>Hello world!</h1>)
+```
+answear: Hello WOrld!
+
+3. What's wrong with this code:
+```
+root.render(
+    <h1>Hi there</h1>
+    <p>This is my website!</p>
+)
+```
+answear: This is not working because it need to be suroounded by other element lik div,main,article ... etc, elements can not be added just under one another.
+
+4. What does it mean for something to be "declarative" instead of "imperative"?
+
+answear: Declarative means that we just provide end of action, without need to provide step by step guide how to do that action.
+
+5. What does it mean for something to be "composable"?
+answear: not sure  about this
+
+After test, we created first Custom Component, i created external component instead of function in same script.
+
+
+Challenge: 
+
+Part 1: - Finished in Day11/index,jsx
+Challenge - recreate the above line of code in vanilla JS by creating and
+appending an h1 to our div#root (without using innerHTML).
+
+- Create a new h1 element (createElement)
+- Give it some textContent
+- Give it a class name of "header"
+- append it as a child (using `appendChild`) of the div#root
+
+Don't use innerHTML to accomplish any of this.
+
+Part 2: finished in Day11/StaticPageDay2/Components/Main.jsx 
+- Add a `<header>` element with an `<img />` element with the image of the 
+  React logo inside (src="react-logo.png") and make sure to set the 
+  width to something more manageable so it doesn't take up the whole screen.
+  Also, as always, you should include some alt text on the image.
+- Add an `<h1>` with some text describing the page. (E.g. "Reasons
+  I'm excited to learn React"). Place it above the ordered list, then wrap
+  the `<h1>` and `<ol>` inside a `<main>` element to keep our semantic
+  structure flowing well.
+- Add a `<footer>` after the list that says: 
+    "© 20xx <last name here> development. All rights reserved."
+
+Quiz 2:
+1. What is a React component?
+
+answear: It is compact function that reduces lines of code in main page ?
+
+2. What's wrong with this code?
+```
+function myComponent() {
+    return (
+        <small>I'm tiny text!</small>
+    )
+}
+```
+answear: Component must be in Pascal code- ALl first letters must be uppercase, in this case myComponent;
+
+3. What's wrong with this code?
+```
+function Header() {
+    return (
+        <header>
+            <img src="./react-logo.png" width="40px" alt="React logo" />
+        </header>
+    )
+}
+
+root.render(Header())
+```
+answear:  We can not reneder Component like function it need to be called like <Header /> or <Header></Header>, like element basicaly.
+
+Using Fragment to surund multiple elements that needs to be renedered in component. It is cleaner and dont add unenececery duplicats of elements;
+Instead of fregment, you can use just <></>
+
+/** Mini Challenge:
+ * 
+ * Move the `header` element from the Page component into 
+ * its own component called "Header"
+ * 
+ * Then render an instance of the Header component inside
+ * the Page component where the `header` used to be.
+ */
+
+I created Header and Footer component, and combined everything in app.jsx Header,Main,Footer and linked them in same render with <></> instead of Fragment.
