@@ -1,8 +1,15 @@
 
 export default function Header(){
     return(
-        <header>
-                <img src="ReactLogo.png" alt="React logo" width="40px" />
+        <header className="header">
+                <img src="ReactLogo.png" alt="React logo" className="logo-img" />
+                <nav>
+                    <ul className="nav-list">
+                        <li className="nav-list-item">Pricing</li>
+                        <li className="nav-list-item">About</li>
+                        <li className="nav-list-item">Contact</li>
+                    </ul>
+                </nav>
         </header>
     )
 }

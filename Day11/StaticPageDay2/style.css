@@ -8,3 +8,24 @@ body {
 h1 {
     margin-top: 40px;
 }
+
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav-list{
+    list-style: none;
+    display: flex;
+    justify-content: end;
+}
+
+.nav-list-item {
+    margin-left: 10px;
+    font-size: 1.1rem;
+}
+
+.logo-img{
+    width: 55px;
+}
