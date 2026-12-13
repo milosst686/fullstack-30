@@ -1,8 +1,9 @@
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background: #27292c;
+    background-color: #282D35;
     color: white;
     text-align: center;
+    margin: 0;
 }
 
 h1 {
@@ -24,8 +25,42 @@ h1 {
 .nav-list-item {
     margin-left: 10px;
     font-size: 1.1rem;
+    color: #61DAFB;
 }
 
 .logo-img{
     width: 55px;
+}
+
+
+.main-main{
+    align-items: center;
+    padding: 60px 30px;
+
+    background-image: url(ReactLogo.png);
+    background-repeat:no-repeat ;
+    background-position: right 65%;
+
+}
+
+.main-h1{
+    font-family: Inter;
+    font-weight: 700;
+    font-size: 2.4rem;
+    margin: 0;
+}
+
+.facts-list{
+    margin-top: 46px;
+    max-width: 400px;
+}
+
+.facts-list > li {
+    margin-block: 20px;
+    line-height: 20px;
+}
+
+.facts-list > li::marker{
+    color: #61DAFB;
+    font-size: 1.5rem;
 }

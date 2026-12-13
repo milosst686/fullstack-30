@@ -1,0 +1,29 @@
+Today we continue working on our css;
+First time using .facts-list > li, this will select all li elements under elemnt that has classname="facts-list";
+we add margin on top and bottom by using margin-block;
+Creting custom colored dots in bullet list with calling pseudo selector called marker ?;
+
+Challenge: Place the gray react logo in the background
+
+Don't use an `img` element, but rather set it as the
+`background-image` of the `main` element.
+
+Hint: you'll need to use the following properties:
+- background-image: url(...)
+- background-repeat
+- background-position
+
+(Or the shorthand `background` property with values for all
+those other properties)
+
+For background you can also use sorter version like  background: url(ReactLogo.png) no-repeat right 65%;
+
+I added acidentaly all changes to day 11 instead of day 12.
+
+Now comes Solo project Challenge:
+*Creating personal bussines card
+*Separate components for:
+    -Info(photo, name,title, buttons...etc)
+    -About section
+    -Interest   
+    -Footer(social icons)
