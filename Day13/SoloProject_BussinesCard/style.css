@@ -3,8 +3,26 @@
 }
 
 body{
+   
+}
+
+.app-div{
+    width: 100%;
+   display: flex;
+    justify-content: center; 
     background-color: #23252C;
 }
+.app-main{
+    margin-top: 45px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+     background-color: #1A1B21;
+     border-radius: 16px 16px 16px 16px;
+     width: 320px;
+}
+
 .info-main {
     display: flex;
     flex-direction: column;
@@ -13,7 +31,6 @@ body{
 .profile-picture{
   height: 320px;
   width: 320px;
-  margin-top: 45px;
   border-radius: 16px 16px 0 0;
  }
 
@@ -106,5 +123,92 @@ body{
     letter-spacing: 0%;
 
     color: #FFFFFF;
+    
+}
+
+.about-main{
+    margin-top: 20px;
+    margin-bottom: 0;
+    display:flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    width: 250px;
+}
+
+.about-main > h1{
+    margin-bottom: 0;
+    font-family: Inter;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 1.563rem;
+    leading-trim: NONE;
+    line-height: 150%;
+    letter-spacing: 0%;
+    color: #F5F5F5;
+}
+
+.about-main > p{
+    font-family: Inter;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 0.9rem;
+    leading-trim: NONE;
+    line-height: 150%;
+    letter-spacing: 0%;
+    color: #F5F5F5;
+    margin: 0;
+
+}
+
+.interest-main{
+    margin-top: 0;
+    display:flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    width: 250px;
+}
+
+.interest-main > h1{
+    margin-bottom: 0;
+    font-family: Inter;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 1.563rem;
+    leading-trim: NONE;
+    line-height: 150%;
+    letter-spacing: 0%;
+    color: #F5F5F5;
+}
+
+.interest-main > p{
+    font-family: Inter;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 0.9rem;
+    leading-trim: NONE;
+    line-height: 150%;
+    letter-spacing: 0%;
+    color: #F5F5F5;
+    margin: 0;
+
+}
+
+.footer-div{
+    height: 65px;
+    width: 100%;
+    background-color: darkgray;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    align-items: center;
+    margin-top: 30px;
+    border-radius: 0 0 16px 16px;
+}
+
+.footer-div > img{
+    height: 25px;
+    width: 25px;
     
 }
