@@ -1,0 +1,35 @@
+Starting section 2 and Data Driven React, with Travel Journal project;
+
+
+Challenge:
+
+- Create an App component in a separate file.
+  Import it here and render it
+- Create a "components" folder and a Header component.
+  Render the Header inside the App component.
+- Follow the Travel Journal design to build the Header
+  for our page.
+
+Did Challenge solo, with a littel difference, i ncode i put gap: 5px, and he used margin riught 7px, he knew by hte eye  ?;
+
+
+Next is preparation for base of the component:
+
+Challenge: Build out the Entry component and render 1 instance of it
+to the App
+
+For now, just hard-code in the data, which you can find in
+japan.md so you don't have to type it all out manually :)
+
+Notes:
+– Only render 1 instance of this Entry component for now
+– I've pulled in marker.png for the little map marker icon
+  that goes next to the location name
+– The main purpose of this challenge is to show you where our limitations
+  currently are, so don't worry about the fact that you're hard-coding all
+  this data into the component.
+
+Again, i used same boxing as tehy did in course, but for some parts i used main and they used article and of course different values for text size, margin ... etc;
+They also used container (div) how they can it image since it challenge image is Portrait, and real image fro mfolder is landscape; --- this is usefull tehnique!;
+What is the best wayt o select elements for begginers, in course they know by experience, are there any rules?;
+flex-shrink: 0 prevent element of flexing and reducing its size;
