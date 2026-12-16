@@ -1,0 +1,66 @@
+Day 16 - transformation of component to reusable component;
+what are props - property?;
+We need to use {} to add js code like variables to jsx file;
+you can use something like new Date().getHours() % 12 to get current time in 12h system/ new Date().getHours() for time in 24h system;
+
+ 
+Challenge: change the hard-coded "night" to display the
+text we determined from the logic above.
+
+
+It was simple, from <h1>Good night</h1> i had to change to <h1>Good {timeOfDay}</h1> since message was stored in timeOfDay;
+
+
+Challenge:
+- Create a Contact component in another file
+- Move one of the contact card articles below into that file
+- import and render 4 instances of that contact card
+    - Think ahead: what's the problem with doing it this way?
+
+Problem is that we will get all same images, text and what ever 1 component have, every other one will have same, since it is not reusable/dynamic.
+
+Prop Quiz:
+1. What do props help us accomplish?
+Make componetns reusable/dynamic
+
+
+2. How do you pass a prop into a component?
+by using props.textexample:
+
+<Text 
+textToDisplay = "This is some text"
+/>
+
+Than in the Text function i would use {props.textToDisplay}
+
+
+3. Can I pass a custom prop (e.g. `blahblahblah={true}`) to a native
+   DOM element? (e.g. <div blahblahblah={true}>) Why or why not?
+   
+   Yes, but wont be used because it is not added to anything
+
+
+4. How do I receive props in a component?
+function Navbar() {
+    return (
+        <header>
+            ...
+        </header>
+    )
+}
+
+answear:
+function Navbar(props) {
+    return (
+        <header>
+            <h1> {props.text}  </h1>
+        </header>
+    )
+}
+
+
+5. What data type is `props` when the component receives it?
+it is object
+
+In the Joek page they created they used {props.setup && <p className="setup">Setup: {props.setup}</p>} to explainthat you can uses props if available 
+where && will use it only if left side (props.setup) exist/is truthy;
